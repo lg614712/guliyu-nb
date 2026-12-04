@@ -1,0 +1,1687 @@
+{
+  "schemaVersion": 5,
+  "scope": "all",
+  "backgroundMode": "semantic-cutout",
+  "segmentationBackend": "auto",
+  "subjectKind": "auto",
+  "generationBackground": "solid-chroma",
+  "threshold": 28,
+  "feather": 12,
+  "safeMargin": 24,
+  "targetOccupancy": 0.78,
+  "trayIcon": {
+    "path": "src/assets/tray/tray-icon.png",
+    "width": 32,
+    "height": 32
+  },
+  "assets": [
+    {
+      "ok": true,
+      "name": "idle-01.png",
+      "state": "idle",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15492714775933158,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6467050718150325,
+      "sourceBounds": [
+        515,
+        223,
+        1020,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        179,
+        397
+      ],
+      "groupSourceMaximum": [
+        517,
+        1124
+      ],
+      "outputBounds": [
+        166,
+        88,
+        345,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "idle-02.png",
+      "state": "idle",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15443378024631077,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6484904360764687,
+      "sourceBounds": [
+        515,
+        223,
+        1017,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        179,
+        397
+      ],
+      "groupSourceMaximum": [
+        517,
+        1124
+      ],
+      "outputBounds": [
+        167,
+        88,
+        345,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "idle-03.png",
+      "state": "idle",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15388192070855033,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6539739781572155,
+      "sourceBounds": [
+        515,
+        223,
+        1011,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        179,
+        397
+      ],
+      "groupSourceMaximum": [
+        517,
+        1124
+      ],
+      "outputBounds": [
+        168,
+        88,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "idle-04.png",
+      "state": "idle",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15799374050564235,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6414539121815566,
+      "sourceBounds": [
+        509,
+        223,
+        1025,
+        1346
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 0.9949874686716792,
+      "referenceVisibleSize": [
+        179,
+        397
+      ],
+      "groupSourceMaximum": [
+        517,
+        1124
+      ],
+      "outputBounds": [
+        165,
+        88,
+        347,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "idle-05.png",
+      "state": "idle",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1551539103190104,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6502216822270538,
+      "sourceBounds": [
+        515,
+        223,
+        1018,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        179,
+        397
+      ],
+      "groupSourceMaximum": [
+        517,
+        1124
+      ],
+      "outputBounds": [
+        167,
+        88,
+        345,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "idle-06.png",
+      "state": "idle",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15727954440646702,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6793485325321806,
+      "sourceBounds": [
+        516,
+        223,
+        1004,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        179,
+        397
+      ],
+      "groupSourceMaximum": [
+        517,
+        1124
+      ],
+      "outputBounds": [
+        169,
+        88,
+        342,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "blink-01.png",
+      "state": "blink",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15733549329969618,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6809827993601127,
+      "sourceBounds": [
+        515,
+        223,
+        1002,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        175,
+        399
+      ],
+      "groupSourceMaximum": [
+        493,
+        1117
+      ],
+      "outputBounds": [
+        169,
+        86,
+        342,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "blink-02.png",
+      "state": "blink",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1577021280924479,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6831812973735237,
+      "sourceBounds": [
+        515,
+        224,
+        1002,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        175,
+        399
+      ],
+      "groupSourceMaximum": [
+        493,
+        1117
+      ],
+      "outputBounds": [
+        169,
+        86,
+        342,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "blink-03.png",
+      "state": "blink",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15748765733506945,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6794674859190988,
+      "sourceBounds": [
+        515,
+        224,
+        1004,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        175,
+        399
+      ],
+      "groupSourceMaximum": [
+        493,
+        1117
+      ],
+      "outputBounds": [
+        169,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "blink-04.png",
+      "state": "blink",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15784496731228298,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6762590319985617,
+      "sourceBounds": [
+        515,
+        223,
+        1007,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        175,
+        399
+      ],
+      "groupSourceMaximum": [
+        493,
+        1117
+      ],
+      "outputBounds": [
+        168,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "blink-05.png",
+      "state": "blink",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15731387668185765,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6794968263296552,
+      "sourceBounds": [
+        515,
+        223,
+        1003,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        175,
+        399
+      ],
+      "groupSourceMaximum": [
+        493,
+        1117
+      ],
+      "outputBounds": [
+        169,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "happy-01.png",
+      "state": "happy",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15098190307617188,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6289935531034629,
+      "sourceBounds": [
+        511,
+        223,
+        1017,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        180,
+        397
+      ],
+      "groupSourceMaximum": [
+        828,
+        1124
+      ],
+      "outputBounds": [
+        166,
+        88,
+        345,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "happy-02.png",
+      "state": "happy",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1387846204969618,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6648230605080475,
+      "sourceBounds": [
+        514,
+        342,
+        1012,
+        1328
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1.0755538502079744,
+      "referenceVisibleSize": [
+        180,
+        397
+      ],
+      "groupSourceMaximum": [
+        828,
+        1124
+      ],
+      "outputBounds": [
+        161,
+        110,
+        350,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "happy-03.png",
+      "state": "happy",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1556176079644097,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.43149818773299736,
+      "sourceBounds": [
+        388,
+        218,
+        1144,
+        1341
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 0.8159600916896119,
+      "referenceVisibleSize": [
+        180,
+        397
+      ],
+      "groupSourceMaximum": [
+        828,
+        1124
+      ],
+      "outputBounds": [
+        147,
+        159,
+        365,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "happy-04.png",
+      "state": "happy",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16780047946506077,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.4280476517933215,
+      "sourceBounds": [
+        352,
+        223,
+        1179,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 0.7824607964359516,
+      "referenceVisibleSize": [
+        180,
+        397
+      ],
+      "groupSourceMaximum": [
+        828,
+        1124
+      ],
+      "outputBounds": [
+        141,
+        174,
+        370,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "happy-05.png",
+      "state": "happy",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1577275594075521,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6771295062995393,
+      "sourceBounds": [
+        515,
+        223,
+        1006,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1.01418510567422,
+      "referenceVisibleSize": [
+        180,
+        397
+      ],
+      "groupSourceMaximum": [
+        828,
+        1124
+      ],
+      "outputBounds": [
+        169,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "greet-01.png",
+      "state": "greet",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16301769680447048,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5491569323732542,
+      "sourceBounds": [
+        515,
+        223,
+        1141,
+        1339
+      ],
+      "sharedScale": 0.3530973451327434,
+      "normalizationCorrection": 1.0080412616321113,
+      "referenceVisibleSize": [
+        224,
+        395
+      ],
+      "groupSourceMaximum": [
+        635,
+        1130
+      ],
+      "outputBounds": [
+        145,
+        88,
+        367,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "greet-02.png",
+      "state": "greet",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1611048380533854,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.529710821545537,
+      "sourceBounds": [
+        515,
+        210,
+        1149,
+        1339
+      ],
+      "sharedScale": 0.3530973451327434,
+      "normalizationCorrection": 0.9962240267920609,
+      "referenceVisibleSize": [
+        224,
+        395
+      ],
+      "groupSourceMaximum": [
+        635,
+        1130
+      ],
+      "outputBounds": [
+        145,
+        89,
+        367,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "greet-03.png",
+      "state": "greet",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16126887003580728,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5345072945275239,
+      "sourceBounds": [
+        515,
+        219,
+        1149,
+        1339
+      ],
+      "sharedScale": 0.3530973451327434,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        224,
+        395
+      ],
+      "groupSourceMaximum": [
+        635,
+        1130
+      ],
+      "outputBounds": [
+        144,
+        90,
+        367,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "greet-04.png",
+      "state": "greet",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1607937282986111,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5348409336030847,
+      "sourceBounds": [
+        515,
+        223,
+        1149,
+        1339
+      ],
+      "sharedScale": 0.3530973451327434,
+      "normalizationCorrection": 1.0012682313276446,
+      "referenceVisibleSize": [
+        224,
+        395
+      ],
+      "groupSourceMaximum": [
+        635,
+        1130
+      ],
+      "outputBounds": [
+        144,
+        91,
+        367,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "greet-05.png",
+      "state": "greet",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1601477728949653,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5317402348835082,
+      "sourceBounds": [
+        514,
+        222,
+        1148,
+        1340
+      ],
+      "sharedScale": 0.3530973451327434,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        224,
+        395
+      ],
+      "groupSourceMaximum": [
+        635,
+        1130
+      ],
+      "outputBounds": [
+        144,
+        90,
+        367,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "peek-01.png",
+      "state": "peek",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15692520141601562,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6792069653785755,
+      "sourceBounds": [
+        515,
+        223,
+        1002,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1.029831871257741,
+      "referenceVisibleSize": [
+        185,
+        398
+      ],
+      "groupSourceMaximum": [
+        784,
+        1117
+      ],
+      "outputBounds": [
+        169,
+        86,
+        342,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "peek-02.png",
+      "state": "peek",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16413709852430555,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.4523248859983554,
+      "sourceBounds": [
+        324,
+        248,
+        1107,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 0.8211378686112335,
+      "referenceVisibleSize": [
+        185,
+        398
+      ],
+      "groupSourceMaximum": [
+        784,
+        1117
+      ],
+      "outputBounds": [
+        141,
+        165,
+        370,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "peek-03.png",
+      "state": "peek",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1634614732530382,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.669610270549955,
+      "sourceBounds": [
+        494,
+        226,
+        1010,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        185,
+        398
+      ],
+      "groupSourceMaximum": [
+        784,
+        1117
+      ],
+      "outputBounds": [
+        164,
+        87,
+        348,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "peek-04.png",
+      "state": "peek",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16080856323242188,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5519773386601643,
+      "sourceBounds": [
+        514,
+        226,
+        1130,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 0.9181651538956689,
+      "referenceVisibleSize": [
+        185,
+        398
+      ],
+      "groupSourceMaximum": [
+        784,
+        1117
+      ],
+      "outputBounds": [
+        155,
+        120,
+        356,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "peek-05.png",
+      "state": "peek",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15471437242296007,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6779737515648391,
+      "sourceBounds": [
+        519,
+        225,
+        1000,
+        1341
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1.0358019611048555,
+      "referenceVisibleSize": [
+        185,
+        398
+      ],
+      "groupSourceMaximum": [
+        784,
+        1117
+      ],
+      "outputBounds": [
+        170,
+        86,
+        341,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "cheer-01.png",
+      "state": "cheer",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": false,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15410486857096353,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6496925575884935,
+      "sourceBounds": [
+        515,
+        223,
+        1015,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 0.9943977150227459,
+      "referenceVisibleSize": [
+        177,
+        399
+      ],
+      "groupSourceMaximum": [
+        501,
+        1117
+      ],
+      "outputBounds": [
+        167,
+        88,
+        344,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "cheer-02.png",
+      "state": "cheer",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": false,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1544036865234375,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6548737474517586,
+      "sourceBounds": [
+        515,
+        223,
+        1012,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 0.9971870549059039,
+      "referenceVisibleSize": [
+        177,
+        399
+      ],
+      "groupSourceMaximum": [
+        501,
+        1117
+      ],
+      "outputBounds": [
+        168,
+        87,
+        344,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "cheer-03.png",
+      "state": "cheer",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": false,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1535059611002604,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6536914835244174,
+      "sourceBounds": [
+        515,
+        223,
+        1010,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        177,
+        399
+      ],
+      "groupSourceMaximum": [
+        501,
+        1117
+      ],
+      "outputBounds": [
+        168,
+        86,
+        344,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "cheer-04.png",
+      "state": "cheer",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": false,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15346739027235243,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6535272330840096,
+      "sourceBounds": [
+        515,
+        223,
+        1010,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        177,
+        399
+      ],
+      "groupSourceMaximum": [
+        501,
+        1117
+      ],
+      "outputBounds": [
+        168,
+        86,
+        344,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "cheer-05.png",
+      "state": "cheer",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": false,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1514036390516493,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6572424249114982,
+      "sourceBounds": [
+        521,
+        224,
+        1007,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1.0098501186675841,
+      "referenceVisibleSize": [
+        177,
+        399
+      ],
+      "groupSourceMaximum": [
+        501,
+        1117
+      ],
+      "outputBounds": [
+        169,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "feed-01.png",
+      "state": "feed",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1508416069878472,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.64494615783312,
+      "sourceBounds": [
+        518,
+        223,
+        1011,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1.0056980518170309,
+      "referenceVisibleSize": [
+        177,
+        397
+      ],
+      "groupSourceMaximum": [
+        644,
+        1124
+      ],
+      "outputBounds": [
+        168,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "feed-02.png",
+      "state": "feed",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15277099609375,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6387829465057918,
+      "sourceBounds": [
+        514,
+        218,
+        1015,
+        1341
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 0.9946846995063062,
+      "referenceVisibleSize": [
+        177,
+        397
+      ],
+      "groupSourceMaximum": [
+        644,
+        1124
+      ],
+      "outputBounds": [
+        168,
+        88,
+        344,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "feed-03.png",
+      "state": "feed",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16028934054904515,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5427176496251478,
+      "sourceBounds": [
+        510,
+        254,
+        1153,
+        1335
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 0.8939197513390456,
+      "referenceVisibleSize": [
+        177,
+        397
+      ],
+      "groupSourceMaximum": [
+        644,
+        1124
+      ],
+      "outputBounds": [
+        154,
+        142,
+        358,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "feed-04.png",
+      "state": "feed",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15100267198350695,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6391655289092061,
+      "sourceBounds": [
+        515,
+        223,
+        1013,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        177,
+        397
+      ],
+      "groupSourceMaximum": [
+        644,
+        1124
+      ],
+      "outputBounds": [
+        168,
+        88,
+        344,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "feed-05.png",
+      "state": "feed",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.1572697957356771,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6779200847751813,
+      "sourceBounds": [
+        515,
+        223,
+        1004,
+        1339
+      ],
+      "sharedScale": 0.35498220640569395,
+      "normalizationCorrection": 1.0085838484282528,
+      "referenceVisibleSize": [
+        177,
+        397
+      ],
+      "groupSourceMaximum": [
+        644,
+        1124
+      ],
+      "outputBounds": [
+        169,
+        86,
+        343,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "notify-01.png",
+      "state": "notify",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15431298149956596,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6454169141175532,
+      "sourceBounds": [
+        515,
+        223,
+        1019,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1.0301024760241628,
+      "referenceVisibleSize": [
+        191,
+        399
+      ],
+      "groupSourceMaximum": [
+        643,
+        1117
+      ],
+      "outputBounds": [
+        166,
+        86,
+        345,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "notify-02.png",
+      "state": "notify",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16389846801757812,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5862807707002893,
+      "sourceBounds": [
+        515,
+        224,
+        1105,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 0.9514269652170786,
+      "referenceVisibleSize": [
+        191,
+        399
+      ],
+      "groupSourceMaximum": [
+        643,
+        1117
+      ],
+      "outputBounds": [
+        156,
+        105,
+        356,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "notify-03.png",
+      "state": "notify",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15206951565212673,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.609481890194493,
+      "sourceBounds": [
+        499,
+        223,
+        1025,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1.0079471448486328,
+      "referenceVisibleSize": [
+        191,
+        399
+      ],
+      "groupSourceMaximum": [
+        643,
+        1117
+      ],
+      "outputBounds": [
+        162,
+        86,
+        349,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "notify-04.png",
+      "state": "notify",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15633604261610243,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.5341045668725799,
+      "sourceBounds": [
+        515,
+        266,
+        1157,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 0.928909920984994,
+      "referenceVisibleSize": [
+        191,
+        399
+      ],
+      "groupSourceMaximum": [
+        643,
+        1117
+      ],
+      "outputBounds": [
+        149,
+        128,
+        362,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "notify-05.png",
+      "state": "notify",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "backgroundPalette": [],
+      "borderCoverage": 1,
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.15859688652886283,
+      "backgroundLikeForegroundRatio": 0,
+      "rectangularFill": 0.6273106468302267,
+      "sourceBounds": [
+        515,
+        223,
+        1048,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "normalizationCorrection": 1,
+      "referenceVisibleSize": [
+        191,
+        399
+      ],
+      "groupSourceMaximum": [
+        643,
+        1117
+      ],
+      "outputBounds": [
+        161,
+        86,
+        351,
+        484
+      ]
+    },
+    {
+      "ok": true,
+      "name": "core-ip/core-ip.png",
+      "state": "core-ip",
+      "cutoutBackend": "rembg:isnet-general-use",
+      "cutoutCached": true,
+      "cutoutAttempts": [],
+      "backgroundInput": "real-alpha",
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "foregroundRatio": 0.16080813937717015,
+      "rectangularFill": 0.5348888685243799,
+      "sourceBounds": [
+        515,
+        223,
+        1149,
+        1339
+      ],
+      "sharedScale": 0.35720680393912263,
+      "outputBounds": [
+        143,
+        86,
+        369,
+        484
+      ]
+    }
+  ]
+}

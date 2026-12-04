@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-AzCA9HRJly2//Hu6wBXUbCVgXs75sCwrKbis8wqX9MY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:;">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>桌宠</title>
+</head>
+<body>
+  <div id="pet-container">
+    <img id="pet-sprite" class="breathing" alt="桌宠" draggable="false">
+    <div id="bubble-wrap">
+      <div id="bubble-clip">
+        <div id="feedback-bubble" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+  <script>!function(){var B=220;function a(){try{var p=window.petAPI;if(!p||!p.settings||typeof p.settings.get!=="function")return;p.settings.get().then(function(s){var k=Number(s&&s.petScale);if(!isFinite(k)||k<=0)k=.8;var w=window.innerWidth||1,h=82*(B*k)/w;if(!isFinite(h)||h<=0)return;if(h>82)h=82;document.documentElement.style.setProperty("--pet-h",h.toFixed(2)+"%")}).catch(function(){})}catch(e){}}a();window.addEventListener("resize",a);window.setInterval(a,800)}();</script>
+</body>
+</html>

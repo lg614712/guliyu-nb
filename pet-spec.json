@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 5,
+  "app": {
+    "name": "赞赞鱼桌宠",
+    "appId": "com.doubao.zanzanyu",
+    "version": "1.0.0",
+    "language": "zh-CN"
+  },
+  "targets": {
+    "windows": {
+      "enabled": true,
+      "arch": "x64"
+    },
+    "macos": {
+      "enabled": false,
+      "arch": "current"
+    }
+  },
+  "character": {
+    "inputType": "single-image",
+    "coreAsset": "core-ip/core-ip.png",
+    "displayName": "赞赞",
+    "archetype": "fish",
+    "personality": [
+      "热心",
+      "爱点赞",
+      "有点憨"
+    ],
+    "preserveTraits": [
+      "橙色圆柱鱼身",
+      "白色大眼球",
+      "黄绿色厚嘴唇",
+      "浅蓝色圆领T恤",
+      "米黄色鱼鳍手脚",
+      "竖大拇指手势"
+    ],
+    "style": "preserve",
+    "mirrorSafe": false
+  },
+  "assetPipeline": {
+    "backgroundMode": "semantic-cutout",
+    "segmentationBackend": "auto",
+    "subjectKind": "auto",
+    "generationBackground": "solid-chroma",
+    "backgroundTolerance": 28,
+    "edgeFeather": 12,
+    "safeMargin": 24,
+    "targetOccupancy": 0.78
+  },
+  "experience": {
+    "theme": {
+      "primary": "#F4512C",
+      "accent": "#FFC24B",
+      "background": "#FFF4EC",
+      "surface": "#FFFFFF",
+      "text": "#3B2A22",
+      "muted": "#9C7B6C",
+      "cornerRadius": 24
+    },
+    "petSizing": {
+      "baseWindowPx": 220,
+      "defaultScale": 0.8
+    },
+    "interactions": [
+      {
+        "id": "cheer-up",
+        "emoji": "👍",
+        "label": "给你点个赞",
+        "stateId": "cheer",
+        "durationMs": 2600,
+        "affectionGain": 4,
+        "feedback": [
+          "收到！这波必须给你点赞",
+          "大拇指给你举高高",
+          "稳住，你能行"
+        ]
+      },
+      {
+        "id": "feed-fish",
+        "emoji": "🐟",
+        "label": "喂小鱼干",
+        "stateId": "feed",
+        "durationMs": 2800,
+        "affectionGain": 5,
+        "feedback": [
+          "小鱼干真香",
+          "吃饱了才有力气给你点赞",
+          "再来一条就更好啦"
+        ]
+      }
+    ]
+  },
+  "motion": {
+    "breathing": {
+      "enabled": true,
+      "periodMs": 3400,
+      "scaleX": 0.01,
+      "scaleY": 0.018
+    },
+    "squashStretch": {
+      "enabled": true,
+      "durationMs": 300,
+      "intensity": 0.07
+    },
+    "idleIntervalMs": {
+      "min": 9000,
+      "max": 15000
+    }
+  },
+  "features": {
+    "transparentWindow": true,
+    "drag": true,
+    "tray": true,
+    "edgeSnap": true,
+    "reminders": true,
+    "interactions": true,
+    "relationship": true,
+    "filePocket": false,
+    "dashboard": true,
+    "typingReaction": false,
+    "autonomousMovement": false
+  },
+  "states": [
+    {
+      "id": "idle",
+      "triggers": [
+        "app:start",
+        "ambient:idle"
+      ],
+      "frames": [
+        "idle-01.png",
+        "idle-02.png",
+        "idle-03.png",
+        "idle-04.png",
+        "idle-05.png",
+        "idle-06.png"
+      ],
+      "frameDurationMs": 180,
+      "loop": true,
+      "priority": 10,
+      "interrupt": "resume",
+      "cooldownMs": 0,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": false
+    },
+    {
+      "id": "blink",
+      "triggers": [
+        "ambient:blink"
+      ],
+      "frames": [
+        "blink-01.png",
+        "blink-02.png",
+        "blink-03.png",
+        "blink-04.png",
+        "blink-05.png"
+      ],
+      "frameDurationMs": 75,
+      "loop": false,
+      "priority": 30,
+      "interrupt": "restart",
+      "cooldownMs": 2500,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "happy",
+      "triggers": [
+        "pointer:tap"
+      ],
+      "frames": [
+        "happy-01.png",
+        "happy-02.png",
+        "happy-03.png",
+        "happy-04.png",
+        "happy-05.png"
+      ],
+      "frameDurationMs": 110,
+      "loop": false,
+      "priority": 70,
+      "interrupt": "restart",
+      "cooldownMs": 300,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "greet",
+      "triggers": [
+        "ambient:random"
+      ],
+      "frames": [
+        "greet-01.png",
+        "greet-02.png",
+        "greet-03.png",
+        "greet-04.png",
+        "greet-05.png"
+      ],
+      "frameDurationMs": 130,
+      "loop": false,
+      "priority": 60,
+      "interrupt": "restart",
+      "cooldownMs": 1000,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "peek",
+      "triggers": [
+        "window:edge-snap"
+      ],
+      "frames": [
+        "peek-01.png",
+        "peek-02.png",
+        "peek-03.png",
+        "peek-04.png",
+        "peek-05.png"
+      ],
+      "frameDurationMs": 120,
+      "loop": false,
+      "priority": 55,
+      "interrupt": "resume",
+      "cooldownMs": 1800,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": false
+    },
+    {
+      "id": "cheer",
+      "triggers": [
+        "interaction:cheer-up"
+      ],
+      "frames": [
+        "cheer-01.png",
+        "cheer-02.png",
+        "cheer-03.png",
+        "cheer-04.png",
+        "cheer-05.png"
+      ],
+      "frameDurationMs": 130,
+      "loop": true,
+      "priority": 85,
+      "interrupt": "restart",
+      "cooldownMs": 250,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "feed",
+      "triggers": [
+        "interaction:feed-fish"
+      ],
+      "frames": [
+        "feed-01.png",
+        "feed-02.png",
+        "feed-03.png",
+        "feed-04.png",
+        "feed-05.png"
+      ],
+      "frameDurationMs": 140,
+      "loop": true,
+      "priority": 85,
+      "interrupt": "restart",
+      "cooldownMs": 300,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": true
+    },
+    {
+      "id": "notify",
+      "triggers": [
+        "reminder:due"
+      ],
+      "frames": [
+        "notify-01.png",
+        "notify-02.png",
+        "notify-03.png",
+        "notify-04.png",
+        "notify-05.png"
+      ],
+      "frameDurationMs": 130,
+      "loop": false,
+      "priority": 75,
+      "interrupt": "restart",
+      "cooldownMs": 400,
+      "direction": "neutral",
+      "anchor": {
+        "x": 0.5,
+        "y": 0.95
+      },
+      "mirrorSafe": false
+    }
+  ],
+  "storage": {
+    "userData": "app-user-data",
+    "filePocket": "documents-app-name"
+  },
+  "build": {
+    "windows": {
+      "arch": "x64",
+      "installer": "squirrel",
+      "portable": "zip"
+    },
+    "macos": {
+      "arch": "current",
+      "diskImage": "dmg",
+      "portable": "zip"
+    },
+    "timeoutMinutes": 30,
+    "unsigned": true
+  }
+}

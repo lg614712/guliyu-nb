@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent !important;
+}
+
+#pet-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  position: relative;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#pet-container:active {
+  cursor: grabbing;
+}
+
+#pet-sprite {
+  width: 100%;
+  /* 角色高度由「桌宠大小」档位换算（--pet-h），默认 82% 留出头顶气泡区 */
+  height: var(--pet-h, 82%);
+  object-fit: contain;
+  object-position: bottom center;
+  pointer-events: none;
+  -webkit-user-drag: none;
+  transform-origin: bottom center;
+  /* 桌宠在窗口内保持绝对静止：动作只由逐帧图片表达，不做缩放呼吸/挤压位移 */
+  transition: none;
+  animation: none;
+}
+
+.breathing {
+  animation: breathe var(--breath-period, 3.2s) ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1, 1); }
+  50% { transform: scale(var(--breath-scale-x, 1.012), var(--breath-scale-y, 1.022)); }
+}
+
+.squash {
+  animation: squash var(--squash-duration, 0.32s) ease-out;
+}
+
+@keyframes squash {
+  0% { transform: scale(1, 1); }
+  50% { transform: scale(calc(1 + var(--squash-intensity, 0.08)), calc(1 - var(--squash-intensity, 0.08))); }
+  100% { transform: scale(1, 1); }
+}
+
+/* 头顶说话气泡：气泡被限制在角色头顶上方的安全区，文字再多也不会压到角色本体 */
+#bubble-wrap {
+  position: absolute;
+  /* 气泡永远贴在角色头顶正上方，随大小档位一起升降 */
+  bottom: var(--pet-h, 82%);
+  left: 0;
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px) scale(0.94);
+  transform-origin: top center;
+  /* 气泡在画面停留约 10 秒：隐藏命令 2 秒后到达，这里再延迟 7.7 秒淡出 */
+  transition: opacity 0.3s ease-out 7.7s, transform 0.3s ease-out 7.7s;
+}
+
+#bubble-wrap:has(#feedback-bubble.show) {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: opacity 0.16s ease-out 0s, transform 0.16s ease-out 0s;
+}
+
+#bubble-clip {
+  flex: 0 1 auto;
+  max-width: 96%;
+  max-height: 25vh;
+  overflow: hidden;
+  padding: 4px 8px;
+  border: 2px solid #F4512C;
+  border-radius: 14px;
+  background: #FFFFFF;
+  box-shadow: 0 6px 14px rgba(59, 42, 34, 0.16);
+}
+
+#feedback-bubble {
+  color: #3B2A22;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  font-size: 9.5px;
+  line-height: 1.15;
+  font-weight: 600;
+  text-align: center;
+  word-break: break-word;
+  /* 最多三行，超出用省略号，保证气泡高度恒定不遮脸 */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+#bubble-wrap::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  margin-left: -7px;
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-top: 8px solid #F4512C;
+}
+
+#bubble-wrap::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  margin-left: -5px;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid #FFFFFF;
+}
